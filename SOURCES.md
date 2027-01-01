@@ -1,12 +1,18 @@
 # 来源与本次修改
 
-公开整理版 v1.0.0，2027 年 1 月 1 日。各子目录沿用各自的许可与署名。本合集没有为不同来源的代码统一更换许可证。第三方名称和图标归各自权利人所有。
+公开整理版 v1.1.0，2027 年 1 月 1 日。各子目录沿用各自的许可与署名。本合集没有为不同来源的代码统一更换许可证。第三方名称和图标归各自权利人所有。
 
 ## 个人整理
 
 - `de-ai-writing` 的写作、改稿和审读流程。用通用参考页替代个人旧稿索引，编辑例句为练习。
 - `research-*` 七项中文科研工作流程及辅助脚本。替换个人工具箱路径、专属审稿表和内部案例。`research-revision` 的中文预审参考页保留对 P-Accept v4.1 方法的说明。
 - `install.py`、可合并的工作规则与示例。压缩包中不带用户配置文件、真实文库、原始业务材料和运行日志。
+
+## v1.1.0 科研工具来源
+
+- [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills/tree/cf1d86a151032053f89089b79f24642240b754cb) 的题录管理、数字一致性、配色和审稿方法。引文技能的 [BibTeX 解析与输出函数](skills/research-citations/scripts/bibtex_cn.py) 节选自该项目。三个目录分别保留 MIT 声明，见[引文](skills/research-citations/references/K-Dense-LICENSE.md)、[证据](skills/research-evidence/references/K-Dense-LICENSE.md)、[返修](skills/research-revision/references/K-Dense-LICENSE.md)。
+- 图表独立阅读参考 [Zhuang Liu 团队的 Figure Guide](https://github.com/zlab-princeton-internal/figure-guide/blob/9efba2eb4b2bbfc72a6ae0563c2f147dbf2eee6e/README_CN.md) 和 [PaperDraw](https://github.com/xzx34/PaperDraw/blob/a35dad39ad33a7f6e1b14fcfeea69d45e2c4a09d/README.zh-CN.md)。匿名与署名恢复参考 [anonymize-paper](https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills/blob/cf30d6452cc6fd0570dd760eb65696f4a3485398/skills/anonymize-paper/SKILL.md)。按中文期刊工作流程重新编写，无需安装这些项目。
+- 本版使用通用核验示例。示例题录仅用于离线演练。内部恢复清单、真实稿件、私人文库及本地测试记录均不随包分发。
 
 ## 基于上游的八项改编
 

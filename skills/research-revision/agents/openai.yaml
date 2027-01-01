@@ -1,4 +1,4 @@
 interface:
   display_name: "论文投稿与返修"
-  short_description: "按目标刊审稿表独立预审，核对投稿包、匿名、实际返修与回复信"
-  default_prompt: "请用 $research-revision 按目标刊要求预审这份稿件，分开判断贡献与证据，列出最影响投稿的问题和通过条件。若是返修材料则逐条核对落实情况。先不改稿、不发送。"
+  short_description: "中文期刊预审、匿名投稿与署名恢复，核查证据和返修意见落实情况"
+  default_prompt: "请用 $research-revision 对照审稿意见、原稿、修订稿和回复信，逐项指出漏答、仅回复未改和需要复核的证据，先不改稿。"

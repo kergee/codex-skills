@@ -2,7 +2,7 @@
 
 从一张可以改字的 PNG 开始。下载后打开 `examples`，用 draw.io Desktop 分别打开 `A.png` 和 `B.png`。找找哪一张能把“按设备类别派单”单独拖走。[实验说明](examples/README.md)
 
-[下载 v1.0.0 压缩包](https://github.com/kergee/codex-skills/releases/download/v1.0.0/codex-skills-v1.0.0.zip) · [发布记录和校验值](https://github.com/kergee/codex-skills/releases/tag/v1.0.0) · [本地测试](TESTS.md) · [来源与改动](SOURCES.md)
+[下载 v1.1.0 压缩包](https://github.com/kergee/codex-skills/releases/download/v1.1.0/codex-skills-v1.1.0.zip) · [发布记录和校验值](https://github.com/kergee/codex-skills/releases/tag/v1.1.0) · [科研技能速查](#科研技能速查) · [本地测试](TESTS.md) · [来源与改动](SOURCES.md)
 
 这套中文技能里，8 项是自己整理的写作和科研流程，另 8 项在公开项目基础上做了中文适配或增加了脚本。只收自用和改过的版本。需要配套的程序或参考资料时，随技能一起保留。可以挑几项安装。
 
@@ -27,6 +27,20 @@
 | 排查异常 | [root-cause](skills/root-cause/SKILL.md) | 已录入 0 分，为什么页面显示缺考？只查原因，先别改。 |
 | 防止再犯 | [prevent-repeat](skills/prevent-repeat/SKILL.md) | 已经找到原因了，请加回归测试，区分 0 分、空值和未提交。 |
 
+## 科研技能速查
+
+v1.1.0 更新了 3 个已有技能，仍可单独安装。图表独立阅读和匿名恢复只在对应任务中加载。
+
+| 拿到什么材料 | 可以这样问 | 核对方法 |
+| --- | --- | --- |
+| 论文、Zotero 导出或 BibTeX | 先离线找重复 DOI，核对题名、作者顺序和页码。哪些引述还得回原文确认？ | [题录核对](skills/research-citations/references/cn-checks.md) |
+| 摘要和数据表 | 核对各处的分母和百分比。能否把这个变化归因于新方法？黑白打印能分清各组吗？ | [数字与灰度](skills/research-evidence/references/cn-checks.md) |
+| 论文图表及图注 | 先只看表 1 和表注，写一句能看出的事实，再看正文有没有夸大。 | [独立阅读](skills/research-evidence/references/figure-reading.md) |
+| 外审意见、两版稿件、回复信 | 逐条指出漏答、已答未改和仍缺依据的地方，保留意见编号。 | [主张与返修](skills/research-revision/references/cn-checks.md) |
+| 匿名稿或录用稿 | 按刊规制作匿名副本，恢复清单放在送审包外。录用后在最新稿恢复署名，保留返修正文。 | [匿名与恢复](skills/research-revision/references/blind-review.md) |
+
+题录脚本默认离线。只在获准时用公开 DOI 联网查题录。匿名核对脚本只读，不能替代对图片、修订、元数据和附件的检查。未公开稿件和个人信息请留在获准环境内。
+
 ## 安装
 
 完整解压 ZIP。仅体验 PNG 实验无需安装技能。使用技能前先看对应的 `SKILL.md` 和脚本。
@@ -41,6 +55,12 @@ python install.py drawio archify --apply
 ```
 
 第二行只装两个绘图技能。要装全部 16 项，用 `python install.py --apply`。同名目录会跳过。脚本不安装软件、不联网、不写配置文件。卸载时只移走自己刚安装的技能文件夹，手工加过的规则也一并移除。
+
+**从 v1.0.0 升级**　先把要升级的同名目录完整备份到技能搜索路径以外，确认备份可读。把旧目录移出搜索路径，再在新解压目录中按需运行下面的命令。已有的个性化改动逐项合并，避免用旧文件覆盖新规则。
+
+```powershell
+python install.py research-citations research-evidence research-revision --apply
+```
 
 新开会话，输入 `$` 查看技能。可先试 `$drawio 帮我画一张设备报修流程图`。要按自然语言选择，参考 [AGENTS.example.md](AGENTS.example.md)，把所需的段落合并进自己的 `AGENTS.md`。保留已有内容，按实际安装的技能调整规则。装了绘图组合后，普通图默认给可编辑的 `.drawio`，交互讲解和仓库导览用 Archify。三种导出格式默认保留图表副本。只想分享画面时说“导出静态 PNG，不带源图”。
 

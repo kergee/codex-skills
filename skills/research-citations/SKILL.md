@@ -1,6 +1,6 @@
 ---
 name: research-citations
-description: 检索相近研究、追溯反证、组织文献综述，核对学术论文或课题的参考文献、DOI、页码、引述、转引、更正撤稿及 Zotero 文献与正文主张的对应关系。论文自身产生的数据是否支持结论由研究证据审查处理。
+description: 检索学术文献与反证，核查中文期刊参考文献、批量 DOI、BibTeX、Zotero 题录、页码、转引及撤稿。区分题录是否相符与原文能否支持主张。论文自身数据复算用 research-evidence。
 ---
 
 # 文献真实性核查
@@ -18,6 +18,8 @@ description: 检索相近研究、追溯反证、组织文献综述，核对学�
 | 句子编号或原句位置 | 文献号、版本与链接 | 书目结论 | 原文定位与依据 | 支持程度 | 可保留的最强说法与缺口 |
 |---|---|---|---|---|---|
 
-检索近作或反证、处理 Zotero、WPS、顺序编码及程序核对时先读[本机引文与核验实例](references/local-checks.md)。可用 `python scripts/citation_inventory.py 稿件.docx` 只读清点正文引文和文献表结构。脚本结果不证明引述正确。
+检索近作或反证、处理 Zotero、WPS、顺序编码及程序核对时先读[引文与核验实例](references/local-checks.md)。可用 `python scripts/citation_inventory.py 稿件.docx` 只读清点正文引文和文献表结构。脚本结果不证明引述正确。
+
+批量核 DOI、查重、对照本地题录或生成候选 BibTeX 时，先看[中文期刊题录核对](references/cn-checks.md)，按需用 [doi_audit.py](scripts/doi_audit.py)。默认离线。仅在获准查询公开标识时联网。DOI 可解析仍要逐字段核对，未命中保留原编号并查原刊。
 
 脚本路径按本技能目录解析，输入用绝对路径。按需运行，不让作者为适配程序重做资料。
