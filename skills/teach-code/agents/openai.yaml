@@ -1,0 +1,4 @@
+interface:
+  display_name: "看懂代码与设计"
+  short_description: "用具体输入、流程图和源码讲清运行过程，结合历史记录解释设计理由"
+  default_prompt: "请用 $teach-code 带我用一个具体例子看懂这个模块如何运作、为什么这样设计，区分历史证据和推测。"

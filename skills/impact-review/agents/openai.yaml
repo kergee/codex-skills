@@ -1,0 +1,4 @@
+interface:
+  display_name: "变更影响审查"
+  short_description: "沿着数据和调用链检查改动对旧数据、下游系统及实际用户的影响"
+  default_prompt: "请用 $impact-review 只读审查本次改动，找出可能受影响的旧数据和下游功能，列出已验证与待验证的风险。"

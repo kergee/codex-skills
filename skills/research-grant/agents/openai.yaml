@@ -1,0 +1,4 @@
+interface:
+  display_name: "课题申报评审"
+  short_description: "对照当批指南、同类立项和研究条件，审查创新、可行性、预算与匿名材料"
+  default_prompt: "请用 $research-grant 对照本批指南和我的申报草稿评审，优先指出硬性风险、重复点和最小补救措施。"

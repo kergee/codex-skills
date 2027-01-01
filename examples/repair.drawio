@@ -1,0 +1,157 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="school-equipment" name="学校设备报修流程">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="790" pageHeight="1117" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="学校设备报修流程图" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacing=0;fontSize=30;fontStyle=1;fontColor=#132E47;" vertex="1" parent="1">
+          <mxGeometry x="40" y="24" width="350" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="key-u" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;ellipse;fillColor=#285DA2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="418" y="40" width="13" height="13" as="geometry" />
+        </mxCell>
+        <mxCell id="role-u" value="报修人" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacing=0;fontSize=16;fontStyle=1;fontColor=#285DA2;" vertex="1" parent="1">
+          <mxGeometry x="438" y="31" width="86" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="key-d" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;ellipse;fillColor=#15796E;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="518" y="40" width="13" height="13" as="geometry" />
+        </mxCell>
+        <mxCell id="role-d" value="受理人员" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacing=0;fontSize=16;fontStyle=1;fontColor=#15796E;" vertex="1" parent="1">
+          <mxGeometry x="538" y="31" width="86" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="key-m" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;ellipse;fillColor=#6956A8;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="640" y="40" width="13" height="13" as="geometry" />
+        </mxCell>
+        <mxCell id="role-m" value="维修人员" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacing=0;fontSize=16;fontStyle=1;fontColor=#6956A8;" vertex="1" parent="1">
+          <mxGeometry x="660" y="31" width="86" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="divider" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fillColor=#DBE5ED;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="82" width="710" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="发现设备故障" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=100;fontSize=17;fontStyle=1;fontColor=#FFFFFF;fillColor=#285DA2;strokeColor=#285DA2;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="42" y="117" width="190" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="submit" value="填写并提交报修单" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=20;fontSize=17;fontStyle=1;fontColor=#164C8D;fillColor=#EBF3FF;strokeColor=#6295D9;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="300" y="115" width="190" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="supply" value="补充缺失信息" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=20;fontSize=17;fontStyle=1;fontColor=#164C8D;fillColor=#EBF3FF;strokeColor=#6295D9;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="558" y="115" width="190" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="check" value="信息齐全？" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rhombus;fontSize=16;fontStyle=1;fontColor=#0F635A;fillColor=#E2F6F2;strokeColor=#43A397;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="293" y="214" width="204" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="back" value="注明缺项并退回" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=20;fontSize=17;fontStyle=1;fontColor=#0F635A;fillColor=#E2F6F2;strokeColor=#43A397;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="558" y="229" width="190" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="assign" value="按设备类别派单" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=20;fontSize=17;fontStyle=1;fontColor=#0F635A;fillColor=#E2F6F2;strokeColor=#43A397;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="300" y="343" width="190" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="diagnose" value="检查设备，定位故障" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=20;fontSize=17;fontStyle=1;fontColor=#51418A;fillColor=#F1EEFF;strokeColor=#9583CD;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="300" y="457" width="190" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="redo" value="安排返修" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=20;fontSize=17;fontStyle=1;fontColor=#0F635A;fillColor=#E2F6F2;strokeColor=#43A397;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="42" y="457" width="190" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="onsite" value="能否现场修复？" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rhombus;fontSize=16;fontStyle=1;fontColor=#51418A;fillColor=#F1EEFF;strokeColor=#9583CD;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="293" y="556" width="204" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="vendor" value="联系维修厂商" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=20;fontSize=17;fontStyle=1;fontColor=#51418A;fillColor=#F1EEFF;strokeColor=#9583CD;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="558" y="571" width="190" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="ship" value="送修并跟进进度" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=20;fontSize=17;fontStyle=1;fontColor=#51418A;fillColor=#F1EEFF;strokeColor=#9583CD;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="558" y="685" width="190" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="pickup" value="取回修好的设备" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=20;fontSize=17;fontStyle=1;fontColor=#51418A;fillColor=#F1EEFF;strokeColor=#9583CD;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="558" y="799" width="190" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="fix" value="现场维修" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=20;fontSize=17;fontStyle=1;fontColor=#51418A;fillColor=#F1EEFF;strokeColor=#9583CD;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="300" y="685" width="190" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="test" value="复测并通知验收" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=20;fontSize=17;fontStyle=1;fontColor=#51418A;fillColor=#F1EEFF;strokeColor=#9583CD;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="300" y="799" width="190" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="approve" value="验收通过？" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rhombus;fontSize=16;fontStyle=1;fontColor=#164C8D;fillColor=#EBF3FF;strokeColor=#6295D9;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="293" y="898" width="204" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="reject" value="说明未解决的问题" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=20;fontSize=17;fontStyle=1;fontColor=#164C8D;fillColor=#EBF3FF;strokeColor=#6295D9;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="42" y="913" width="190" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="finish" value="记录结果，关单归档" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=100;fontSize=17;fontStyle=1;fontColor=#FFFFFF;fillColor=#15796E;strokeColor=#15796E;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="300" y="1029" width="190" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="info" value="&lt;b&gt;报修单填写要点&lt;/b&gt;&lt;div style=&quot;line-height:1.55;margin-top:10px&quot;&gt;楼名与房间号&lt;br&gt;设备名称或编号&lt;br&gt;故障现象&lt;br&gt;报修人及联系方式&lt;/div&gt;" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=7;strokeColor=none;fillColor=#F3F7FA;fontColor=#3B5268;fontSize=15;align=left;spacingLeft=16;" vertex="1" parent="1">
+          <mxGeometry x="42" y="212" width="190" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="e-start-submit" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#294D68;strokeColor=#294D68;" edge="1" source="start" target="submit" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-submit-check" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#294D68;strokeColor=#294D68;" edge="1" source="submit" target="check" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-check-assign" value="是" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#294D68;strokeColor=#294D68;" edge="1" source="check" target="assign" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="18" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-check-back" value="否" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#697F96;strokeColor=#697F96;" edge="1" source="check" target="back" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-back-supply" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#697F96;strokeColor=#697F96;" edge="1" source="back" target="supply" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-supply-submit" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#697F96;strokeColor=#697F96;" edge="1" source="supply" target="submit" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-assign-diagnose" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#294D68;strokeColor=#294D68;" edge="1" source="assign" target="diagnose" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-diagnose-onsite" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#294D68;strokeColor=#294D68;" edge="1" source="diagnose" target="onsite" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-onsite-fix" value="是" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#294D68;strokeColor=#294D68;" edge="1" source="onsite" target="fix" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="18" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-onsite-vendor" value="否" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#697F96;strokeColor=#697F96;" edge="1" source="onsite" target="vendor" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-vendor-ship" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#697F96;strokeColor=#697F96;" edge="1" source="vendor" target="ship" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-ship-pickup" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#697F96;strokeColor=#697F96;" edge="1" source="ship" target="pickup" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-pickup-test" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#697F96;strokeColor=#697F96;" edge="1" source="pickup" target="test" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-fix-test" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#294D68;strokeColor=#294D68;" edge="1" source="fix" target="test" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-test-approve" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#294D68;strokeColor=#294D68;" edge="1" source="test" target="approve" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-approve-finish" value="是" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#294D68;strokeColor=#294D68;" edge="1" source="approve" target="finish" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="18" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-approve-reject" value="否" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#697F96;strokeColor=#697F96;" edge="1" source="approve" target="reject" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-reject-redo" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#697F96;strokeColor=#697F96;" edge="1" source="reject" target="redo" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-redo-diagnose" value="" style="html=1;fontFamily=Microsoft YaHei;whiteSpace=wrap;align=center;verticalAlign=middle;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=block;endFill=1;endSize=7;strokeWidth=1.8;labelBackgroundColor=#FFFFFF;fontSize=15;fontStyle=1;fontColor=#697F96;strokeColor=#697F96;" edge="1" source="redo" target="diagnose" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

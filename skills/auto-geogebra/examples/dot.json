@@ -1,0 +1,78 @@
+{
+  "filename": "lesson.html",
+  "commands": [
+    "a = Slider(15, 165, 1, 1, 364, false, true, false, false)",
+    "SetValue(a, 60)",
+    "SetCoords(a, 330, 74)",
+    "SetCaption(a, \"夹角（度）\")",
+    "O = (0, 0)",
+    "A = (1, 0)",
+    "B = (cos(a*pi/180), sin(a*pi/180))",
+    "u = Vector(O, A)",
+    "v = Vector(O, B)",
+    "d = x(u)*x(v) + y(u)*y(v)",
+    "H = (x(B), 0)",
+    "g = Segment(B, H)",
+    "c = Curve(cos(t), sin(t), t, 0, pi)",
+    "r = Segment((-1, 0), (1, 0))",
+    "j = Segment(O, H)",
+    "k = Curve(0.21*cos(t), 0.21*sin(t), t, 0, a*pi/180)",
+    "txt = Text(\"夹角  \" + a + \"°      两个单位向量的点积  =  \" + d, (-1, -0.26))",
+    "hint = Text(If(a < 90, \"锐角时，投影朝右，点积为正。\", If(a > 90, \"钝角时，投影朝左，点积为负。\", \"两向量垂直，点积为零。\")), (-1, -0.43))",
+    "SetColor(c, 0.76, 0.81, 0.86)",
+    "SetColor(r, 0.65, 0.7, 0.8)",
+    "SetColor(g, 0.33, 0.41, 0.5)",
+    "SetColor(a, 0, 0.48, 0.46)",
+    "SetColor(A, 0.09, 0.32, 0.77)",
+    "SetColor(u, 0.09, 0.32, 0.77)",
+    "SetColor(B, 0, 0.48, 0.46)",
+    "SetColor(v, 0, 0.48, 0.46)",
+    "SetColor(O, 0.08, 0.14, 0.26)",
+    "SetPointSize(H, 6)",
+    "SetColor(H, 0.9, 0.34, 0.08)",
+    "SetColor(j, 0.9, 0.34, 0.08)",
+    "SetColor(k, 0.06, 0.56, 0.52)",
+    "SetColor(txt, 0.09, 0.19, 0.34)",
+    "SetColor(hint, 0.32, 0.38, 0.47)",
+    "SetLineStyle(g, 1)",
+    "SetLineThickness(c, 3)",
+    "SetLineThickness(r, 3)",
+    "SetLineThickness(u, 11)",
+    "SetLineThickness(v, 11)",
+    "SetLineThickness(j, 6)",
+    "SetLineThickness(k, 5)",
+    "ZoomIn(-1.55, -0.76, 1.55, 1.565)"
+  ],
+  "visibleLabels": [
+    "A",
+    "B"
+  ],
+  "showAxes": false,
+  "title": "点积为什么会变负？",
+  "checks": [
+    {
+      "set": {
+        "a": 60
+      },
+      "expect": {
+        "d": 0.5
+      }
+    },
+    {
+      "set": {
+        "a": 90
+      },
+      "expect": {
+        "d": 0
+      }
+    },
+    {
+      "set": {
+        "a": 120
+      },
+      "expect": {
+        "d": -0.5
+      }
+    }
+  ]
+}

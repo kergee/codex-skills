@@ -1,0 +1,4 @@
+interface:
+  display_name: "研究证据审查"
+  short_description: "复算关键指标，检验最强反驳和作者依据，区分证据不足、冲突与材料不可见"
+  default_prompt: "请用 $research-evidence 核查关键主张，先找最强反例，再回查对作者有利的依据，区分冲突、证据不足和暂时看不到的材料，给出最强可保留结论与最小补证，先不改稿。"

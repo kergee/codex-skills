@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文写作与去 AI 味"
+  short_description: "结合你的公众号旧稿写科普和随笔，润色中文表达，保留事实与个人语气"
+  default_prompt: "请用 $de-ai-writing 按我以往的公众号风格润色这篇稿子，保留事实和原意，直接给正文。"

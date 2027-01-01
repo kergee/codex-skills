@@ -1,0 +1,4 @@
+interface:
+  display_name: "文献真实性核查"
+  short_description: "查清题录和原文能否支持引句，追踪更正、撤稿及 Zotero 引文问题"
+  default_prompt: "请用 $research-citations 逐条核查这份稿件的引用，分开报告题录真伪、原文支持程度和待核页码，不改稿。"

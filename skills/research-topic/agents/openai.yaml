@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研选题论证"
+  short_description: "从真实工作分歧找到研究问题，判断适合写论文、申报课题还是先补证"
+  default_prompt: "请用 $research-topic 判断这段工作经历够不够写论文，能否发展为课题，给一个最值得验证的问题，先不改稿。"

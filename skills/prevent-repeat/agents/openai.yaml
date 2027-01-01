@@ -1,0 +1,4 @@
+interface:
+  display_name: "防止错误复发"
+  short_description: "从重复出错的实例中提炼规则，建立能拦住旧错误的自动检查"
+  default_prompt: "请用 $prevent-repeat 找出这个项目反复出错的原因，建立能拦住旧错误又能放过正确样例的检查并实测。"

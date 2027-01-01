@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研素材积累与选题发现"
+  short_description: "把旧项目、教学和笔记整理成可追溯的卡片，跨项目找反例、研究问题和补证办法"
+  default_prompt: "请用 $research-knowledge 从我指定的材料中提炼卡片，找出值得比较的案例、一个可能推翻判断的反例和最小补证办法，推荐下一项科研技能。先预览，不入库、不改稿。"

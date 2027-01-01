@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manim 中文教学动画"
+  short_description: "制作数学、算法和计算机原理的分步教学动画，交付视频和源码"
+  default_prompt: "用 $manim 把这个知识点做成适合初学者的中文教学动画，先演示再解释，交付 MP4 和可编辑源码。"

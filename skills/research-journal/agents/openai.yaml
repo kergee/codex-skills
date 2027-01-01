@@ -1,0 +1,4 @@
+interface:
+  display_name: "目标期刊分析"
+  short_description: "对照投稿要求与可比的同栏近作，判断新增贡献、最适栏目和改投条件"
+  default_prompt: "请用 $research-journal 独立判断这篇论文值得投哪里，核对投稿要求与可比近作，指出相对最相近文章的新增判断和最小补强项，先不改稿。"

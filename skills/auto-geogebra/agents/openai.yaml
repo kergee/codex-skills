@@ -1,0 +1,4 @@
+interface:
+  display_name: "GeoGebra 中文教学实验"
+  short_description: "把数学想法做成可拖动的二维或三维课件，导出原生文件与交互网页"
+  default_prompt: "用 $auto-geogebra 做一个能拖动滑块、观察函数图像变化的中文课堂实验，交付网页和可编辑课件。"

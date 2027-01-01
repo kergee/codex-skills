@@ -1,0 +1,5 @@
+interface:
+  display_name: "draw.io 可编辑图表"
+  short_description: "制作可编辑流程图与架构图，导出 PDF、SVG、PNG 默认嵌入源图并核验"
+  default_prompt: "用 $drawio 画一张同事能继续修改的审批流程图，保留独立节点和连接线。"
+  icon_small: "./drawio-logo.svg"

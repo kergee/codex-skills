@@ -1,0 +1,196 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "教师申请审批流程",
+    "locale": "zh-CN",
+    "output": "teacher-approval.html",
+    "quality_profile": "showcase",
+    "legend": {
+      "entries": {
+        "frontend": {
+          "label": "教师操作"
+        },
+        "backend": {
+          "label": "检查与审批"
+        },
+        "database": {
+          "label": "归档"
+        },
+        "security": {
+          "label": "审批未通过"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "teacher",
+      "label": "申请教师"
+    },
+    {
+      "id": "office",
+      "label": "办公室"
+    },
+    {
+      "id": "review",
+      "label": "审批与归档"
+    },
+    {
+      "id": "EX",
+      "label": "未通过",
+      "variant": "exception"
+    }
+  ],
+  "mainPath": [
+    "submit",
+    "check",
+    "approve",
+    "archive"
+  ],
+  "nodes": [
+    {
+      "id": "submit",
+      "lane": "teacher",
+      "col": 0,
+      "type": "frontend",
+      "icon": "upload",
+      "label": "教师提交申请",
+      "sublabel": "将申请和材料交给办公室",
+      "detail": "教师把申请和相关材料一起交给办公室。",
+      "explanation": "提交后，办公室先核对材料。主管会在材料齐全后收到申请。"
+    },
+    {
+      "id": "supplement",
+      "lane": "teacher",
+      "col": 1,
+      "type": "frontend",
+      "icon": "edit",
+      "label": "教师补齐材料",
+      "sublabel": "按缺项逐一补充",
+      "detail": "教师对照办公室指出的缺项补齐材料，再交回办公室。",
+      "explanation": "补交后仍由办公室复查。材料齐全才能转交主管，仍有缺项就继续补充。"
+    },
+    {
+      "id": "check",
+      "lane": "office",
+      "col": 1,
+      "type": "backend",
+      "icon": "search",
+      "label": "办公室检查材料",
+      "sublabel": "材料是否齐全？",
+      "detail": "办公室逐项核对材料。齐全就交主管审批，缺材料就退回教师。",
+      "explanation": "首次提交和补交都要经过这一环节。办公室检查材料是否齐全，主管负责决定申请能否通过。"
+    },
+    {
+      "id": "sendBack",
+      "lane": "office",
+      "col": 2,
+      "type": "backend",
+      "icon": "sync",
+      "label": "退回补齐",
+      "sublabel": "向教师说明缺少哪些材料",
+      "detail": "办公室把申请退回教师，指出需要补交的材料。",
+      "explanation": "退回时，申请还没有进入主管审批。教师补齐材料后，申请可以继续办理。"
+    },
+    {
+      "id": "approve",
+      "lane": "review",
+      "col": 2,
+      "type": "backend",
+      "icon": "decision",
+      "label": "主管审批",
+      "sublabel": "是否通过申请？",
+      "detail": "主管审阅申请和材料，决定是否通过。",
+      "explanation": "材料齐全意味着可以进入审批。主管作出决定后，通过的申请进入归档，未通过的申请需要向教师说明原因。"
+    },
+    {
+      "id": "archive",
+      "lane": "review",
+      "col": 3,
+      "type": "database",
+      "icon": "doc",
+      "label": "归档",
+      "sublabel": "审批通过，办理结束",
+      "detail": "将审批通过的申请及相关材料归档。",
+      "explanation": "沿着通过分支走到这里，本次申请办理结束。"
+    },
+    {
+      "id": "explain",
+      "lane": "EX",
+      "col": 2,
+      "type": "security",
+      "icon": "bell",
+      "label": "告知未通过原因",
+      "sublabel": "向教师说明原因后结束",
+      "detail": "将审批结果和未通过的具体原因告知申请教师。",
+      "explanation": "主管已经作出审批决定。告知原因后，本次办理结束，流程不会自动退回补材料。"
+    }
+  ],
+  "edges": [
+    {
+      "id": "handoff",
+      "from": "submit",
+      "to": "check",
+      "label": "交材料",
+      "role": "main",
+      "variant": "emphasis"
+    },
+    {
+      "id": "complete",
+      "from": "check",
+      "to": "approve",
+      "label": "材料齐全",
+      "role": "main",
+      "variant": "emphasis"
+    },
+    {
+      "id": "passed",
+      "from": "approve",
+      "to": "archive",
+      "label": "通过",
+      "role": "main",
+      "variant": "emphasis"
+    },
+    {
+      "id": "missing",
+      "from": "check",
+      "to": "sendBack",
+      "label": "缺材料",
+      "role": "branch"
+    },
+    {
+      "id": "listMissing",
+      "from": "sendBack",
+      "to": "supplement",
+      "label": "指出缺项",
+      "role": "branch"
+    },
+    {
+      "id": "resubmit",
+      "from": "supplement",
+      "to": "check",
+      "label": "补交复查",
+      "role": "return",
+      "variant": "dashed"
+    },
+    {
+      "id": "denied",
+      "from": "approve",
+      "to": "explain",
+      "label": "未通过",
+      "role": "error",
+      "variant": "security"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "培训提问",
+      "items": [
+        "教师补交材料后，下一步由谁处理？",
+        "请从“教师补齐材料”沿箭头回到办公室，找出进入主管审批的条件。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<style>
+#geo-panel {display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;padding:10px 14px;margin:6px 0;border:1px solid var(--line);border-radius:10px;flex-shrink:0;color:var(--ink);background:var(--paper);font:16px/1.5 "Microsoft YaHei",sans-serif}
+#geo-panel input {min-width:125px;max-width:430px;flex:1;accent-color:#00857f;cursor:ew-resize}
+#geo-panel output {font-variant-numeric:tabular-nums;font-weight:600;min-width:4.8em}
+#geo-panel strong {font-size:17px;margin-right:auto}
+@media (max-width:700px){#geo-panel{font-size:14px;gap:4px 10px}#geo-panel strong {width:100%}}
+</style>
+<div id="geo-panel"><strong></strong><label for="geo-slide"></label><input type="range" id="geo-slide" disabled><output id="geo-in">…</output><span></span><output id="geo-out" aria-live="polite">…</output></div>
+<script>
+(()=>{
+ const p=__PANEL_DATA__;
+ const panel=document.getElementById('geo-panel');
+ panel.querySelector('strong').textContent=document.title;
+ panel.querySelector('label').textContent=p.label;
+ panel.querySelector('span').textContent=p.unitLabel;
+ const control=document.getElementById('geo-slide');
+ const x=document.getElementById('geo-in'), y=document.getElementById('geo-out');
+ Object.assign(control,{min:p.min,max:p.max,step:p.step});
+ const fmt=v=>Number.isFinite(v)?String(Math.round(v*1000)/1000):'未定义';
+ function sync(){
+   const g=window.ggbApplet;
+   if(window.geogebraStudio?.status!=='ready'||!g?.exists?.(p.slider)||!g.exists(p.readout)){control.disabled=true;return}
+   const a=g.getValue(p.slider),b=g.getValue(p.readout);
+   if(document.activeElement!==control)control.value=a;
+   if(x.value!==fmt(a))x.value=fmt(a);
+   if(y.value!==fmt(b))y.value=fmt(b);
+   control.disabled=false;
+ }
+ control.addEventListener('input',()=>{window.ggbApplet.setValue(p.slider,Number(control.value));sync()});
+ setInterval(sync,200);
+})();
+</script>

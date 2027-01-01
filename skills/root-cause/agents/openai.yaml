@@ -1,0 +1,4 @@
+interface:
+  display_name: "故障根因排查"
+  short_description: "复现问题，验证原因，用相同的输入和环境检查修复效果及回归风险"
+  default_prompt: "请用 $root-cause 排查这个故障，先复现并验证原因，再按授权范围处理和复验。"

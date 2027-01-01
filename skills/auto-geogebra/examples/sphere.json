@@ -1,0 +1,85 @@
+{
+  "filename": "sphere.html",
+  "title": "球的截面为什么变小？",
+  "mode": "3D",
+  "showAxes": false,
+  "view3D": {
+    "bounds": [
+      -2.6,
+      2.6,
+      -2.6,
+      2.6,
+      -2.7,
+      2.7
+    ],
+    "direction": [
+      -4,
+      -6,
+      3.2
+    ]
+  },
+  "commands": [
+    "h = Slider(-1.9, 1.9, 0.1, 1, 300, false, true, false, false)",
+    "SetValue(h, 1.2)",
+    "SetCaption(h, \"截面高度\")",
+    "SetCoords(h, 72, 68)",
+    "O = (0, 0, 0)",
+    "P = (0, 0, h)",
+    "s = Sphere(O, 2)",
+    "p = Plane(P, (1, 0, h), (0, 1, h))",
+    "c = IntersectPath(p, s)",
+    "r = Radius(c)",
+    "Q = (r, 0, h)",
+    "g = Segment(P, Q)",
+    "b = Segment(O, Q)",
+    "l = Segment(O, P)",
+    "SetColor(s, 0.1, 0.44, 0.78)",
+    "SetFilling(s, 0.12)",
+    "SetColor(p, 0, 0.57, 0.6)",
+    "SetFilling(p, 0.16)",
+    "SetColor(c, 0.02, 0.52, 0.52)",
+    "SetLineThickness(c, 7)",
+    "SetColor(g, 0.94, 0.36, 0.06)",
+    "SetLineThickness(g, 9)",
+    "SetColor(l, 0.1, 0.26, 0.64)",
+    "SetColor(b, 0.1, 0.26, 0.64)"
+  ],
+  "visibleLabels": [
+    "Q"
+  ],
+  "checks": [
+    {
+      "set": {
+        "h": 1.2
+      },
+      "expect": {
+        "r": 1.6
+      }
+    },
+    {
+      "set": {
+        "h": 0
+      },
+      "expect": {
+        "r": 2
+      }
+    },
+    {
+      "set": {
+        "h": -1.6
+      },
+      "expect": {
+        "r": 1.2
+      }
+    }
+  ],
+  "panel": {
+    "slider": "h",
+    "label": "截面高度 h",
+    "min": -1.9,
+    "max": 1.9,
+    "step": 0.1,
+    "readout": "r",
+    "unitLabel": "截面半径 r"
+  }
+}
