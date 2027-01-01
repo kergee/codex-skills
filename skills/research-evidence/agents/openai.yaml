@@ -1,4 +1,4 @@
 interface:
   display_name: "研究证据审查"
-  short_description: "复算关键指标，核对分母和证据，检查图表能否独立读懂及灰度可辨性"
+  short_description: "设计最小验证，判断试点去留，复核分母、核心主张、图表表达与灰度"
   default_prompt: "请用 $research-evidence 对照摘要、表格和原始记录，复算关键比例，找出分母变化和证据不足的判断，先不改稿。"

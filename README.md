@@ -2,7 +2,7 @@
 
 从一张可以改字的 PNG 开始。下载后打开 `examples`，用 draw.io Desktop 分别打开 `A.png` 和 `B.png`。找找哪一张能把“按设备类别派单”单独拖走。[实验说明](examples/README.md)
 
-[下载 v1.1.0 压缩包](https://github.com/kergee/codex-skills/releases/download/v1.1.0/codex-skills-v1.1.0.zip) · [发布记录和校验值](https://github.com/kergee/codex-skills/releases/tag/v1.1.0) · [科研技能速查](#科研技能速查) · [本地测试](TESTS.md) · [来源与改动](SOURCES.md)
+[下载 v1.2.0 压缩包](https://github.com/kergee/codex-skills/releases/download/v1.2.0/codex-skills-v1.2.0.zip) · [发布记录和校验值](https://github.com/kergee/codex-skills/releases/tag/v1.2.0) · [论文流程图](#中文期刊论文写作与投稿流程) · [科研技能速查](#科研技能速查) · [本地测试](TESTS.md) · [来源与改动](SOURCES.md)
 
 这套中文技能里，8 项是自己整理的写作和科研流程，另 8 项在公开项目基础上做了中文适配或增加了脚本。只收自用和改过的版本。需要配套的程序或参考资料时，随技能一起保留。可以挑几项安装。
 
@@ -29,10 +29,15 @@
 
 ## 科研技能速查
 
-v1.1.0 更新了 3 个已有技能，仍可单独安装。图表独立阅读和匿名恢复只在对应任务中加载。
+v1.2.0 更新课题申报、研究证据和文献核查三个技能。下面前五项按需读取。只查预算、复算一个百分比或比对 DOI 时，可直接做单项核对。
 
 | 拿到什么材料 | 可以这样问 | 核对方法 |
 | --- | --- | --- |
+| 立项依据 | 先只看这一段，用跨学科评审的口吻复述研究问题。哪一句最先让你困惑？ | [陌生评审初读](skills/research-grant/references/first-reader.md) |
+| 课题任务和周期 | 只有半年，哪些任务能合并或延后？不能牺牲哪些验收条件？ | [方案取舍](skills/research-grant/references/scope.md) |
+| 申报技术路线图 | 查每条箭头的原文依据，标出并行任务、无依据的连线和反馈结束条件。先别画。 | [路线逻辑](skills/research-grant/references/route.md) |
+| 试点记录 | 哪些结果支持扩大，哪些应停止，哪些只能暂缓？查一查有没有漏计的样本和成本。 | [预试与停止条件](skills/research-evidence/references/pilot.md) |
+| 一组文献 | 帮我排阅读顺序，找出需要回到原始研究核对的综述结论。 | [分层阅读](skills/research-citations/references/reading.md) |
 | 论文、Zotero 导出或 BibTeX | 先离线找重复 DOI，核对题名、作者顺序和页码。哪些引述还得回原文确认？ | [题录核对](skills/research-citations/references/cn-checks.md) |
 | 摘要和数据表 | 核对各处的分母和百分比。能否把这个变化归因于新方法？黑白打印能分清各组吗？ | [数字与灰度](skills/research-evidence/references/cn-checks.md) |
 | 论文图表及图注 | 先只看表 1 和表注，写一句能看出的事实，再看正文有没有夸大。 | [独立阅读](skills/research-evidence/references/figure-reading.md) |
@@ -40,6 +45,19 @@ v1.1.0 更新了 3 个已有技能，仍可单独安装。图表独立阅读和�
 | 匿名稿或录用稿 | 按刊规制作匿名副本，恢复清单放在送审包外。录用后在最新稿恢复署名，保留返修正文。 | [匿名与恢复](skills/research-revision/references/blind-review.md) |
 
 题录脚本默认离线。只在获准时用公开 DOI 联网查题录。匿名核对脚本只读，不能替代对图片、修订、元数据和附件的检查。未公开稿件和个人信息请留在获准环境内。
+
+## 中文期刊论文写作与投稿流程
+
+[可编辑源图](examples/journal-workflow.drawio) · [查看完整 PNG](examples/journal-workflow.drawio.png) · [编辑和回读方法](examples/README.md#编辑论文流程图)
+
+从实践问题出发，沿中间的主线走到录用定稿。遇到证据不足、退稿或返修，沿橙色箭头查看下一步。左侧列出每个阶段可选的技能。课题申报是独立任务，按需选用。
+
+<details>
+<summary>展开查看流程图</summary>
+
+![中文期刊论文写作与投稿流程](examples/journal-workflow.drawio.png)
+
+</details>
 
 ## 安装
 
@@ -56,11 +74,13 @@ python install.py drawio archify --apply
 
 第二行只装两个绘图技能。要装全部 16 项，用 `python install.py --apply`。同名目录会跳过。脚本不安装软件、不联网、不写配置文件。卸载时只移走自己刚安装的技能文件夹，手工加过的规则也一并移除。
 
-**从 v1.0.0 升级**　先把要升级的同名目录完整备份到技能搜索路径以外，确认备份可读。把旧目录移出搜索路径，再在新解压目录中按需运行下面的命令。已有的个性化改动逐项合并，避免用旧文件覆盖新规则。
+**从旧版升级**　先把要升级的同名目录完整备份到技能搜索路径以外，确认备份可读。把旧目录移出搜索路径，再在新解压目录中按需运行下面的命令。已有的个性化改动逐项合并，避免用旧文件覆盖新规则。
 
 ```powershell
-python install.py research-citations research-evidence research-revision --apply
+python install.py research-grant research-evidence research-citations --apply
 ```
+
+以上命令只安装 v1.2.0 改动的三项。从 v1.0.0 直接升级，若还要用 v1.1.0 的匿名与署名恢复功能，按同样方式一并更新 `research-revision`。
 
 新开会话，输入 `$` 查看技能。可先试 `$drawio 帮我画一张设备报修流程图`。要按自然语言选择，参考 [AGENTS.example.md](AGENTS.example.md)，把所需的段落合并进自己的 `AGENTS.md`。保留已有内容，按实际安装的技能调整规则。装了绘图组合后，普通图默认给可编辑的 `.drawio`，交互讲解和仓库导览用 Archify。三种导出格式默认保留图表副本。只想分享画面时说“导出静态 PNG，不带源图”。
 

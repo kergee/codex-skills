@@ -1,11 +1,13 @@
 ---
 name: research-citations
-description: 检索学术文献与反证，核查中文期刊参考文献、批量 DOI、BibTeX、Zotero 题录、页码、转引及撤稿。区分题录是否相符与原文能否支持主张。论文自身数据复算用 research-evidence。
+description: 检索学术文献和反证，安排综述与原始研究的分层阅读、筛选和批判性精读。核查中文期刊引文、批量 DOI、BibTeX、Zotero、页码、转引和撤稿。区分题录与原文支持程度。论文自身数据复算用 research-evidence。
 ---
 
 # 文献真实性核查
 
 逐条回答两个独立问题。书目与版本是否吻合？这句话是否得到该版本原文支持？用中文给可复查的定位，未知就注明。不因 DOI 可解析、题目相似或多个模型同意而给出“已核实”。
+
+入门某领域、安排阅读、筛文献、精读或对照综述与原始研究时读[分层阅读](references/reading.md)。单条核引、题录查重或导出跳过。外部文献的指标辨析、简单差值和支持程度在这里完成，无需另读研究证据技能。另需独立复算原始数据或设计试验时再转交。
 
 ## 工作方法
 
@@ -18,7 +20,7 @@ description: 检索学术文献与反证，核查中文期刊参考文献、批�
 | 句子编号或原句位置 | 文献号、版本与链接 | 书目结论 | 原文定位与依据 | 支持程度 | 可保留的最强说法与缺口 |
 |---|---|---|---|---|---|
 
-检索近作或反证、处理 Zotero、WPS、顺序编码及程序核对时先读[引文与核验实例](references/local-checks.md)。可用 `python scripts/citation_inventory.py 稿件.docx` 只读清点正文引文和文献表结构。脚本结果不证明引述正确。
+需设计检索式、查反证或处理 Zotero 文库、WPS 和顺序编码时读[引文与核验实例](references/local-checks.md)。可用 `python scripts/citation_inventory.py 稿件.docx` 只读清点正文引文和文献表结构。脚本结果不证明引述正确。
 
 批量核 DOI、查重、对照本地题录或生成候选 BibTeX 时，先看[中文期刊题录核对](references/cn-checks.md)，按需用 [doi_audit.py](scripts/doi_audit.py)。默认离线。仅在获准查询公开标识时联网。DOI 可解析仍要逐字段核对，未命中保留原编号并查原刊。
 
